@@ -1,0 +1,21 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.bak
+
+# Local environment files
+.env
+.env.*
+venv/
+.venv/
+__pycache__/
+
+# Logs
+*.log
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

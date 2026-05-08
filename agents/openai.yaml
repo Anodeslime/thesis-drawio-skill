@@ -1,0 +1,7 @@
+interface:
+  display_name: "Thesis Drawio Skill"
+  short_description: "Paper-ready draw.io diagrams for thesis figures"
+  default_prompt: "Use $thesis-drawio-skill to refine a thesis draw.io diagram with clean layout, manual arrows, and export-ready SVG/PNG."
+
+policy:
+  allow_implicit_invocation: true
